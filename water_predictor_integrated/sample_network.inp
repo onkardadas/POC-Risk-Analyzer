@@ -1,0 +1,116 @@
+[TITLE]
+Sample Test Water Distribution Network (for Pre-Simulation Risk Predictor demo)
+
+[JUNCTIONS]
+;ID    Elev    Demand   Pattern
+J1     5       2        1
+J2     8       5        1
+J3     10      8        1
+J4     14      10       1
+J5     9       6        1
+J6     11      4        1
+J7     20      18       1
+J8     25      12       1
+
+[RESERVOIRS]
+;ID    Head    Pattern
+R1     55
+
+[PIPES]
+;ID  Node1  Node2  Length  Diameter  Roughness  MinorLoss  Status
+P1   R1     J1     200     300       130        0          Open
+P2   J1     J2     300     250       130        0          Open
+P3   J2     J3     400     200       130        0          Open
+P4   J3     J4     500     150       130        0          Open
+P5   J2     J5     250     150       130        0          Open
+P6   J5     J6     200     100       130        0          Open
+P7   J3     J7     600     80        130        0          Open
+P8   J7     J8     300     80        130        0          Open
+
+[TANKS]
+
+[PUMPS]
+
+[VALVES]
+
+[TAGS]
+
+[DEMANDS]
+
+[STATUS]
+
+[PATTERNS]
+;ID  Multipliers
+1    1.0
+
+[CURVES]
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+
+[EMITTERS]
+
+[QUALITY]
+
+[SOURCES]
+
+[REACTIONS]
+
+[MIXING]
+
+[TIMES]
+ Duration           0:00
+ Hydraulic Timestep 1:00
+ Quality Timestep   0:05
+ Pattern Timestep   1:00
+ Pattern Start      0:00
+ Report Timestep    1:00
+ Report Start       0:00
+ Start ClockTime    12 am
+ Statistic          None
+
+[REPORT]
+ Status             No
+ Summary            No
+ Page               0
+
+[OPTIONS]
+ Units              LPS
+ Headloss           H-W
+ Specific Gravity   1.0
+ Viscosity          1.0
+ Trials             40
+ Accuracy           0.001
+ CHECKFREQ          2
+ MAXCHECK           10
+ DAMPLIMIT          0
+ Unbalanced         Continue 10
+ Pattern            1
+ Demand Multiplier  1.0
+ Emitter Exponent   0.5
+ Quality            None mg/L
+ Diffusivity        1.0
+ Tolerance          0.01
+
+[COORDINATES]
+;Node   X-Coord   Y-Coord
+R1      0         0
+J1      100       0
+J2      200       0
+J3      300       0
+J4      400       0
+J5      200       -100
+J6      200       -200
+J7      300       100
+J8      300       200
+
+[VERTICES]
+
+[LABELS]
+
+[BACKDROP]
+
+[END]
